@@ -1,9 +1,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
   reactCompiler: true,
   turbopack: {
     rules: {
@@ -11,7 +8,19 @@ const nextConfig: NextConfig = {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },
+      "*.html": {
+        loaders: ["raw-loader"],
+        as: "*.js",
+      },
     },
+  },
+  webpack(config) {
+    config.module.rules.push({
+      test: /\.html$/,
+      resourceQuery: /raw/,
+      type: "asset/source",
+    });
+    return config;
   },
 };
 

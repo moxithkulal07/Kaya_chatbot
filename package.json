@@ -1,5 +1,5 @@
 {
-  "name": "kaya-tmp",
+  "name": "kaya-ai",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,18 +9,27 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@google/genai": "^3.6.1",
+    "highlight.js": "^11.12.0",
+    "lucide-react": "^1.84.0",
     "next": "16.4.6",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "remark-gfm": "^4.0.1",
+    "three128": "npm:three@^0.160.1"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/three128": "npm:@types/three@^0.160.0",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "raw-loader": "^4.0.2",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }
